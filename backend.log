@@ -1287,3 +1287,43 @@ DOzen starting up
 OpenLIT telemetry disabled via config
 Prometheus metrics server on :8000
 INFO:     Application startup complete.
+INFO:     127.0.0.1:56736 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56746 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56746 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48308 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48320 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45952 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45938 - "GET /metrics/summary HTTP/1.1" 200 OK
