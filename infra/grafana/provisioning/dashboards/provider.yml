@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: DOzen
+    folder: DOzen
+    type: file
+    options:
+      path: /etc/grafana/provisioning/dashboards

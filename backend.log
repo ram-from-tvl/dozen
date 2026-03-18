@@ -1,0 +1,1289 @@
+nohup: ignoring input
+INFO:     Will watch for changes in these directories: ['/home/ramkumar/Desktop/aise_hack/DOzen']
+INFO:     Uvicorn running on http://0.0.0.0:5001 (Press CTRL+C to quit)
+INFO:     Started reloader process [9068] using WatchFiles
+gradient_adk tracing enabled
+INFO:     Started server process [9071]
+INFO:     Waiting for application startup.
+DOzen starting up
+OpenLIT telemetry disabled via config
+Prometheus metrics server on :8000
+INFO:     Application startup complete.
+INFO:     127.0.0.1:47322 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47322 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47322 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47322 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47322 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41170 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41180 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41180 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41170 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41190 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41198 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41202 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:41210 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:52424 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52434 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42542 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42542 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45634 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45634 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54550 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54550 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41618 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41622 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41636 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41652 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41660 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:41670 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:41676 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41676 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54720 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54724 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54738 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54738 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50360 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50360 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50372 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50372 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44218 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44218 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44222 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44222 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54246 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54246 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54258 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54258 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53074 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53074 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53078 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53078 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:44238 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44242 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44258 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44274 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44286 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:44288 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44290 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44300 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44310 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44320 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:44322 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:50584 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50586 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50592 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50600 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38138 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38150 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38160 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38164 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38170 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:38186 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:38188 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38188 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55398 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55400 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55408 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55408 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44496 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44498 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44498 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37366 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37366 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37382 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37382 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49682 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49682 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38314 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38314 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38328 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38328 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40024 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40024 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40026 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40026 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48902 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48902 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:48904 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:48916 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:48926 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:48902 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48932 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48942 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48948 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48956 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48972 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38738 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38740 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38746 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38750 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35486 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35486 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35492 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35492 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42846 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42860 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42846 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42860 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47628 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47630 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47628 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47630 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38618 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38630 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38618 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38630 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:41226 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41226 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41238 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41238 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47530 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47530 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41338 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41338 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42306 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42306 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36050 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36052 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36054 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36062 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36066 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:36078 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:42258 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42258 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54322 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54324 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42248 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42248 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33356 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33356 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50212 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50228 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:50228 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50212 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50236 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50248 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50250 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:50264 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:54854 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54854 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52458 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52458 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60294 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60294 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50760 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50760 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58420 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58420 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55114 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55114 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41982 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41982 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35286 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35286 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35784 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35784 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36008 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36008 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:39462 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39472 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39472 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39462 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39778 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39794 - "GET /history HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:39778 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39462 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39794 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39472 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39798 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39800 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:40424 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40428 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39676 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39676 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55886 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55886 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34970 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34970 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50070 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50070 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59408 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59408 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55216 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55216 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51192 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51192 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47164 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47164 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46112 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46112 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40114 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40114 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55492 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55492 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43346 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43346 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32936 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32936 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58364 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58364 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55330 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55330 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43654 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43654 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42426 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42426 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34368 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34368 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35954 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35954 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51108 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51108 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53272 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53272 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44064 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44064 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51974 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51974 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58018 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58018 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52504 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52514 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:52514 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52504 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52528 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52540 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52544 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:52548 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:56598 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56600 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51888 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51904 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "HighLoad", "severity": "critical", "droplet_id": "123456789"}, "annotations": {"summary": "System load average > 5"}, "startsAt": "2026-03-18T19:05:26Z"}]}
+Pipeline start alert=HighLoad severity=critical
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "System load average exceeds 5",
+  "action": "resize-droplet",
+  "targetId": "123456789",
+  "severity": "critical"
+}
+Plan action=resize-droplet targetId=123456789
+Request URL: 'https://api.digitalocean.com/v2/customers/my/balance'
+Request method: 'GET'
+Request headers:
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '6ddeed03-22fd-11f1-b014-489ebd2ff37e'
+    'User-Agent': 'azsdk-python-pydo/0.28.0 Python/3.12.3 (Linux-6.17.0-14-generic-x86_64-with-glibc2.39)'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+Response status: 200
+Response headers:
+    'Date': 'Wed, 18 Mar 2026 19:05:30 GMT'
+    'Content-Type': 'application/json'
+    'Transfer-Encoding': 'chunked'
+    'Connection': 'keep-alive'
+    'Content-Encoding': 'REDACTED'
+    'grpc-metadata-billing-reads-actual-data-source': 'REDACTED'
+    'grpc-metadata-content-type': 'REDACTED'
+    'ratelimit-limit': 'REDACTED'
+    'ratelimit-remaining': 'REDACTED'
+    'ratelimit-reset': 'REDACTED'
+    'x-gateway': 'REDACTED'
+    'x-request-id': 'REDACTED'
+    'x-response-from': 'REDACTED'
+    'do-upstream-service-time': 'REDACTED'
+    'cf-cache-status': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Server': 'cloudflare'
+    'CF-RAY': 'REDACTED'
+Month-to-date spend $0.00 / threshold $50.00
+Droplet 123456789 → {'type': 'resize', 'size': 's-1vcpu-2gb'}
+Request URL: 'https://api.digitalocean.com/v2/droplets/123456789/actions'
+Request method: 'POST'
+Request headers:
+    'Content-Type': 'application/json'
+    'Content-Length': '41'
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '6f056715-22fd-11f1-935a-489ebd2ff37e'
+    'User-Agent': 'azsdk-python-pydo/0.28.0 Python/3.12.3 (Linux-6.17.0-14-generic-x86_64-with-glibc2.39)'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+Response status: 404
+Response headers:
+    'Date': 'Wed, 18 Mar 2026 19:05:31 GMT'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Transfer-Encoding': 'chunked'
+    'Connection': 'keep-alive'
+    'Content-Encoding': 'REDACTED'
+    'Cache-Control': 'max-age=0, private, must-revalidate'
+    'ratelimit-limit': 'REDACTED'
+    'ratelimit-remaining': 'REDACTED'
+    'ratelimit-reset': 'REDACTED'
+    'x-envoy-upstream-service-time': 'REDACTED'
+    'x-gateway': 'REDACTED'
+    'x-request-id': 'REDACTED'
+    'x-response-from': 'REDACTED'
+    'x-runtime': 'REDACTED'
+    'do-upstream-service-time': 'REDACTED'
+    'cf-cache-status': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Server': 'cloudflare'
+    'CF-RAY': 'REDACTED'
+Execution failed: Droplet 123456789 not found in your DO account. Ensure the droplet_id label in your alert rules matches a real Droplet ID.
+INFO:     127.0.0.1:38608 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36456 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36472 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "SlightLatency", "severity": "warning", "droplet_id": "123456789"}, "annotations": {"summary": "Latency slightly elevated"}, "startsAt": "2026-03-18T19:05:42Z"}]}
+Pipeline start alert=SlightLatency severity=warning
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Warning alert triggered due to slight latency elevation.",
+  "action": "noop",
+  "targetId": "123456789",
+  "severity": "warning"
+}
+Plan action=noop targetId=123456789
+INFO:     127.0.0.1:36480 - "POST /alert HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "DiskFillingUp", "severity": "critical", "droplet_id": "123456789"}, "annotations": {"summary": "Disk space > 90%"}, "startsAt": "2026-03-18T19:05:50Z"}]}
+Pipeline start alert=DiskFillingUp severity=critical
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Disk space is over 90%",
+  "action": "noop",
+  "targetId": "123456789",
+  "severity": "critical"
+}
+Plan action=noop targetId=123456789
+INFO:     127.0.0.1:53570 - "POST /alert HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "MemoryLeak", "severity": "critical", "droplet_id": "123456789"}, "annotations": {"summary": "Memory critically low"}, "startsAt": "2026-03-18T19:05:58Z"}]}
+Pipeline start alert=MemoryLeak severity=critical
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Memory critically low due to a memory leak.",
+  "action": "restart-droplet",
+  "targetId": "123456789",
+  "severity": "critical"
+}
+Plan action=restart-droplet targetId=123456789
+Droplet 123456789 → {'type': 'power_cycle'}
+Request URL: 'https://api.digitalocean.com/v2/droplets/123456789/actions'
+Request method: 'POST'
+Request headers:
+    'Content-Type': 'application/json'
+    'Content-Length': '23'
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '8028e71d-22fd-11f1-842b-489ebd2ff37e'
+    'User-Agent': 'azsdk-python-pydo/0.28.0 Python/3.12.3 (Linux-6.17.0-14-generic-x86_64-with-glibc2.39)'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+Response status: 404
+Response headers:
+    'Date': 'Wed, 18 Mar 2026 19:06:00 GMT'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Transfer-Encoding': 'chunked'
+    'Connection': 'keep-alive'
+    'Content-Encoding': 'REDACTED'
+    'Cache-Control': 'max-age=0, private, must-revalidate'
+    'ratelimit-limit': 'REDACTED'
+    'ratelimit-remaining': 'REDACTED'
+    'ratelimit-reset': 'REDACTED'
+    'x-envoy-upstream-service-time': 'REDACTED'
+    'x-gateway': 'REDACTED'
+    'x-request-id': 'REDACTED'
+    'x-response-from': 'REDACTED'
+    'x-runtime': 'REDACTED'
+    'do-upstream-service-time': 'REDACTED'
+    'cf-cache-status': 'REDACTED'
+    'Server': 'cloudflare'
+    'CF-RAY': 'REDACTED'
+Execution failed: Droplet 123456789 not found in your DO account. Ensure the droplet_id label in your alert rules matches a real Droplet ID.
+INFO:     127.0.0.1:55784 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43614 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43618 - "GET /healthz HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "HighCPU", "severity": "critical", "droplet_id": "123456789"}, "annotations": {"summary": "CPU usage > 95%"}, "startsAt": "2026-03-18T19:06:07Z"}]}
+Pipeline start alert=HighCPU severity=critical
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "High CPU usage is exceeding 95%",
+  "action": "restart-droplet",
+  "targetId": "123456789",
+  "severity": "critical"
+}
+Plan action=restart-droplet targetId=123456789
+Droplet 123456789 → {'type': 'power_cycle'}
+Request URL: 'https://api.digitalocean.com/v2/droplets/123456789/actions'
+Request method: 'POST'
+Request headers:
+    'Content-Type': 'application/json'
+    'Content-Length': '23'
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '85e5cfbd-22fd-11f1-97de-489ebd2ff37e'
+    'User-Agent': 'azsdk-python-pydo/0.28.0 Python/3.12.3 (Linux-6.17.0-14-generic-x86_64-with-glibc2.39)'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+Response status: 404
+Response headers:
+    'Date': 'Wed, 18 Mar 2026 19:06:09 GMT'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Transfer-Encoding': 'chunked'
+    'Connection': 'keep-alive'
+    'Content-Encoding': 'REDACTED'
+    'Cache-Control': 'max-age=0, private, must-revalidate'
+    'ratelimit-limit': 'REDACTED'
+    'ratelimit-remaining': 'REDACTED'
+    'ratelimit-reset': 'REDACTED'
+    'x-envoy-upstream-service-time': 'REDACTED'
+    'x-gateway': 'REDACTED'
+    'x-request-id': 'REDACTED'
+    'x-response-from': 'REDACTED'
+    'x-runtime': 'REDACTED'
+    'do-upstream-service-time': 'REDACTED'
+    'cf-cache-status': 'REDACTED'
+    'Server': 'cloudflare'
+    'CF-RAY': 'REDACTED'
+Execution failed: Droplet 123456789 not found in your DO account. Ensure the droplet_id label in your alert rules matches a real Droplet ID.
+INFO:     127.0.0.1:43630 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56756 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56766 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:54812 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54818 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54820 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54824 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54834 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:54846 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:35144 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35158 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35520 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35524 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35524 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35524 - "GET /metrics/summary HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'demo_chaos_test.py'. Reloading...
+INFO:     Shutting down
+INFO:     connection closed
+INFO:     Waiting for application shutdown.
+DOzen shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [9071]
+gradient_adk tracing enabled
+INFO:     Started server process [13430]
+INFO:     Waiting for application startup.
+DOzen starting up
+OpenLIT telemetry disabled via config
+Prometheus metrics server on :8000
+INFO:     Application startup complete.
+INFO:     127.0.0.1:57098 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57110 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57126 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57136 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57150 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57162 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57176 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:57190 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39600 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39606 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36762 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36768 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58448 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "GET /healthz HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'demo_chaos_test.py'. Reloading...
+INFO:     Shutting down
+INFO:     connection closed
+INFO:     Waiting for application shutdown.
+DOzen shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13430]
+gradient_adk tracing enabled
+INFO:     Started server process [13582]
+INFO:     Waiting for application startup.
+DOzen starting up
+OpenLIT telemetry disabled via config
+Prometheus metrics server on :8000
+INFO:     Application startup complete.
+INFO:     127.0.0.1:42250 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42264 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47284 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47284 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34474 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34474 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54598 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54598 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60050 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60050 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48650 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48650 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35156 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35156 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46954 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46954 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48828 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48828 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38402 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38402 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58730 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58730 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54856 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54856 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41662 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41662 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40790 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40804 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40804 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40790 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33586 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33592 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33598 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:33602 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "MemoryLeak-Database", "severity": "warning", "droplet_id": "123456780"}, "annotations": {"summary": "Memory consumption increasing on DB layer"}, "startsAt": "2026-03-18T19:17:21Z"}]}
+Pipeline start alert=MemoryLeak-Database severity=warning
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Memory consumption is increasing on the DB layer.",
+  "action": "noop",
+  "targetId": "123456780",
+  "severity": "warning"
+}
+Plan action=noop targetId=123456780
+INFO:     127.0.0.1:33616 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33624 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33626 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "Minor-CPU-Load", "severity": "warning", "droplet_id": "123456786"}, "annotations": {"summary": "Container CPU load mildly elevated"}, "startsAt": "2026-03-18T19:17:33Z"}]}
+Pipeline start alert=Minor-CPU-Load severity=warning
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Container CPU load mildly elevated",
+  "action": "noop",
+  "targetId": "123456786",
+  "severity": "warning"
+}
+Plan action=noop targetId=123456786
+INFO:     127.0.0.1:39050 - "POST /alert HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "HighCPU-Target", "severity": "critical", "droplet_id": "559247201"}, "annotations": {"summary": "CRITICAL: Core Web Server unresponsive. CPU 100%. Requires hard reboot."}, "startsAt": "2026-03-18T19:17:41Z"
+Pipeline start alert=HighCPU-Target severity=critical
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "High CPU usage on Core Web Server",
+  "action": "restart-droplet",
+  "targetId": "559247201",
+  "severity": "critical"
+}
+Plan action=restart-droplet targetId=559247201
+Droplet 559247201 → {'type': 'power_cycle'}
+Request URL: 'https://api.digitalocean.com/v2/droplets/559247201/actions'
+Request method: 'POST'
+Request headers:
+    'Content-Type': 'application/json'
+    'Content-Length': '23'
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '233b7fb3-22ff-11f1-988c-489ebd2ff37e'
+    'User-Agent': 'azsdk-python-pydo/0.28.0 Python/3.12.3 (Linux-6.17.0-14-generic-x86_64-with-glibc2.39)'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+Response status: 201
+Response headers:
+    'Date': 'Wed, 18 Mar 2026 19:17:43 GMT'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Content-Length': '3386'
+    'Connection': 'keep-alive'
+    'CF-RAY': 'REDACTED'
+    'Cache-Control': 'max-age=0, private, must-revalidate'
+    'ratelimit-limit': 'REDACTED'
+    'ratelimit-remaining': 'REDACTED'
+    'ratelimit-reset': 'REDACTED'
+    'x-envoy-upstream-service-time': 'REDACTED'
+    'x-gateway': 'REDACTED'
+    'x-request-id': 'REDACTED'
+    'x-response-from': 'REDACTED'
+    'x-runtime': 'REDACTED'
+    'do-upstream-service-time': 'REDACTED'
+    'cf-cache-status': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Server': 'cloudflare'
+DO response: {'id': 3097167006, 'status': 'in-progress', 'type': 'power_cycle', 'started_at': '2026-03-18T19:17:43Z', 'completed_at': None, 'resource_id': 559247201, 'resource_type': 'droplet', 'region': {'name': 'New York 3', 'slug': 'nyc3', 'features': ['backups', 'ipv6', 'metadata', 'install_agent', 'storage', 'image_transfer'], 'available': True, 'sizes': ['s-1vcpu-512mb-10gb', 's-1vcpu-1gb', 's-1vcpu-1gb-amd', 's-1vcpu-1gb-intel', 's-1vcpu-1gb-35gb-intel', 's-1vcpu-2gb', 's-1vcpu-2gb-amd', 's-1vcpu-2gb-intel', 's-1vcpu-2gb-70gb-intel', 's-2vcpu-2gb', 's-2vcpu-2gb-amd', 's-2vcpu-2gb-intel', 's-2vcpu-2gb-90gb-intel', 's-2vcpu-4gb', 's-2vcpu-4gb-amd', 's-2vcpu-4gb-intel', 's-2vcpu-4gb-120gb-intel', 's-2vcpu-8gb-amd', 'c-2', 'c2-2vcpu-4gb', 's-2vcpu-8gb-160gb-intel', 's-4vcpu-8gb', 's-4vcpu-8gb-amd', 's-4vcpu-8gb-intel', 'c5-2vcpu-4gb', 'g-2vcpu-8gb', 's-4vcpu-8gb-240gb-intel', 'gd-2vcpu-8gb', 'g-2vcpu-8gb-intel', 'gd-2vcpu-8gb-intel', 's-4vcpu-16gb-amd', 'm-2vcpu-16gb', 'c-4', 'g6_5-2vcpu-8gb', 'g5_5-2vcpu-8gb-intel', 'c2-4vcpu-8gb', 's-4vcpu-16gb-320gb-intel', 'm-2vcpu-16gb-intel', 'm3-2vcpu-16gb', 'c-4-intel', 'm3-2vcpu-16gb-intel', 's-8vcpu-16gb-amd', 's-8vcpu-16gb-intel', 'c2-4vcpu-8gb-intel', 'c5-4vcpu-8gb', 'g-4vcpu-16gb', 's-8vcpu-16gb-480gb-intel', 'so-2vcpu-16gb-intel', 'so-2vcpu-16gb', 'm6-2vcpu-16gb', 'gd-4vcpu-16gb', 'so1_5-2vcpu-16gb-intel', 'g-4vcpu-16gb-intel', 'gd-4vcpu-16gb-intel', 'c5-4vcpu-8gb-intel', 'so1_5-2vcpu-16gb', 's-8vcpu-32gb-amd', 'm-4vcpu-32gb', 'c-8', 'g6_5-4vcpu-16gb', 'g5_5-4vcpu-16gb-intel', 'c2-8vcpu-16gb', 's-8vcpu-32gb-640gb-intel', 'm-4vcpu-32gb-intel', 'm3-4vcpu-32gb', 'c-8-intel', 'm3-4vcpu-32gb-intel', 'c2-8vcpu-16gb-intel', 'c5-8vcpu-16gb', 'g-8vcpu-32gb', 'so-4vcpu-32gb-intel', 'so-4vcpu-32gb', 'm6-4vcpu-32gb', 'gd-8vcpu-32gb', 'so1_5-4vcpu-32gb-intel', 'g-8vcpu-32gb-intel', 'gd-8vcpu-32gb-intel', 'c5-8vcpu-16gb-intel', 'so1_5-4vcpu-32gb', 'm-8vcpu-64gb', 'c-16', 'g6_5-8vcpu-32gb', 'g5_5-8vcpu-32gb-intel', 'c2-16vcpu-32gb', 'm-8vcpu-64gb-intel', 'm3-8vcpu-64gb', 'c-16-intel', 'm3-8vcpu-64gb-intel', 'c2-16vcpu-32gb-intel', 'c5-16vcpu-32gb', 'g-16vcpu-64gb', 'so-8vcpu-64gb-intel', 'so-8vcpu-64gb', 'm6-8vcpu-64gb', 'gd-16vcpu-64gb', 'so1_5-8vcpu-64gb-intel', 'g-16vcpu-64gb-intel', 'gd-16vcpu-64gb-intel', 'c5-16vcpu-32gb-intel', 'so1_5-8vcpu-64gb', 'm-16vcpu-128gb', 'c-32', 'g6_5-16vcpu-64gb', 'g5_5-16vcpu-64gb-intel', 'c2-32vcpu-64gb', 'm-16vcpu-128gb-intel', 'm3-16vcpu-128gb', 'c-32-intel', 'm3-16vcpu-128gb-intel', 'c2-32vcpu-64gb-intel', 'c5-32vcpu-64gb', 'c-48', 'm-24vcpu-192gb', 'g-32vcpu-128gb', 'so-16vcpu-128gb-intel', 'so-16vcpu-128gb', 'm6-16vcpu-128gb', 'gd-32vcpu-128gb', 'so1_5-16vcpu-128gb-intel', 'c2-48vcpu-96gb', 'm-24vcpu-192gb-intel', 'g-32vcpu-128gb-intel', 'm3-24vcpu-192gb', 'g-40vcpu-160gb', 'gd-32vcpu-128gb-intel', 'c5-32vcpu-64gb-intel', 'so1_5-16vcpu-128gb', 'c-48-intel', 'm3-24vcpu-192gb-intel', 'm-32vcpu-256gb', 'gd-40vcpu-160gb', 'g6_5-32vcpu-128gb', 'c2-48vcpu-96gb-intel', 'g5_5-32vcpu-128gb-intel', 'so-24vcpu-192gb-intel', 'so-24vcpu-192gb', 'm6-24vcpu-192gb', 'm-32vcpu-256gb-intel', 'c-60-intel', 'm3-32vcpu-256gb', 'so1_5-24vcpu-192gb-intel', 'm3-32vcpu-256gb-intel', 'g6_5-40vcpu-160gb', 'g-48vcpu-192gb-intel', 'gd-48vcpu-192gb-intel', 'c5-48vcpu-96gb-intel', 'so1_5-24vcpu-192gb', 'so-32vcpu-256gb-intel', 'so-32vcpu-256gb', 'm6-32vcpu-256gb', 'g5_5-48vcpu-192gb-intel', 'so1_5-32vcpu-256gb-intel', 'm-48vcpu-384gb-intel', 'c5-60vcpu-120gb-intel', 'so1_5-32vcpu-256gb', 'm3-48vcpu-384gb-intel', 'g5_5-60vcpu-240gb-intel']}, 'region_slug': 'nyc3'}
+Pipeline complete result={'id': 3097167006, 'status': 'in-progress', 'type': 'power_cycle', 'started_at': '2026-03-18T19:17:43Z', 'completed_at': None, 'resource_id': 559247201, 'resource_type': 'droplet', 'region': {'name': 'New York 3', 'slug': 'nyc3', 'features': ['backups', 'ipv6', 'metadata', 'install_agent', 'storage', 'image_transfer'], 'available': True, 'sizes': ['s-1vcpu-512mb-10gb', 's-1vcpu-1gb', 's-1vcpu-1gb-amd', 's-1vcpu-1gb-intel', 's-1vcpu-1gb-35gb-intel', 's-1vcpu-2gb', 's-1vcpu-2gb-amd', 's-1vcpu-2gb-intel', 's-1vcpu-2gb-70gb-intel', 's-2vcpu-2gb', 's-2vcpu-2gb-amd', 's-2vcpu-2gb-intel', 's-2vcpu-2gb-90gb-intel', 's-2vcpu-4gb', 's-2vcpu-4gb-amd', 's-2vcpu-4gb-intel', 's-2vcpu-4gb-120gb-intel', 's-2vcpu-8gb-amd', 'c-2', 'c2-2vcpu-4gb', 's-2vcpu-8gb-160gb-intel', 's-4vcpu-8gb', 's-4vcpu-8gb-amd', 's-4vcpu-8gb-intel', 'c5-2vcpu-4gb', 'g-2vcpu-8gb', 's-4vcpu-8gb-240gb-intel', 'gd-2vcpu-8gb', 'g-2vcpu-8gb-intel', 'gd-2vcpu-8gb-intel', 's-4vcpu-16gb-amd', 'm-2vcpu-16gb', 'c-4', 'g6_5-2vcpu-8gb', 'g5_5-2vcpu-8gb-intel', 'c2-4vcpu-8gb', 's-4vcpu-16gb-320gb-intel', 'm-2vcpu-16gb-intel', 'm3-2vcpu-16gb', 'c-4-intel', 'm3-2vcpu-16gb-intel', 's-8vcpu-16gb-amd', 's-8vcpu-16gb-intel', 'c2-4vcpu-8gb-intel', 'c5-4vcpu-8gb', 'g-4vcpu-16gb', 's-8vcpu-16gb-480gb-intel', 'so-2vcpu-16gb-intel', 'so-2vcpu-16gb', 'm6-2vcpu-16gb', 'gd-4vcpu-16gb', 'so1_5-2vcpu-16gb-intel', 'g-4vcpu-16gb-intel', 'gd-4vcpu-16gb-intel', 'c5-4vcpu-8gb-intel', 'so1_5-2vcpu-16gb', 's-8vcpu-32gb-amd', 'm-4vcpu-32gb', 'c-8', 'g6_5-4vcpu-16gb', 'g5_5-4vcpu-16gb-intel', 'c2-8vcpu-16gb', 's-8vcpu-32gb-640gb-intel', 'm-4vcpu-32gb-intel', 'm3-4vcpu-32gb', 'c-8-intel', 'm3-4vcpu-32gb-intel', 'c2-8vcpu-16gb-intel', 'c5-8vcpu-16gb', 'g-8vcpu-32gb', 'so-4vcpu-32gb-intel', 'so-4vcpu-32gb', 'm6-4vcpu-32gb', 'gd-8vcpu-32gb', 'so1_5-4vcpu-32gb-intel', 'g-8vcpu-32gb-intel', 'gd-8vcpu-32gb-intel', 'c5-8vcpu-16gb-intel', 'so1_5-4vcpu-32gb', 'm-8vcpu-64gb', 'c-16', 'g6_5-8vcpu-32gb', 'g5_5-8vcpu-32gb-intel', 'c2-16vcpu-32gb', 'm-8vcpu-64gb-intel', 'm3-8vcpu-64gb', 'c-16-intel', 'm3-8vcpu-64gb-intel', 'c2-16vcpu-32gb-intel', 'c5-16vcpu-32gb', 'g-16vcpu-64gb', 'so-8vcpu-64gb-intel', 'so-8vcpu-64gb', 'm6-8vcpu-64gb', 'gd-16vcpu-64gb', 'so1_5-8vcpu-64gb-intel', 'g-16vcpu-64gb-intel', 'gd-16vcpu-64gb-intel', 'c5-16vcpu-32gb-intel', 'so1_5-8vcpu-64gb', 'm-16vcpu-128gb', 'c-32', 'g6_5-16vcpu-64gb', 'g5_5-16vcpu-64gb-intel', 'c2-32vcpu-64gb', 'm-16vcpu-128gb-intel', 'm3-16vcpu-128gb', 'c-32-intel', 'm3-16vcpu-128gb-intel', 'c2-32vcpu-64gb-intel', 'c5-32vcpu-64gb', 'c-48', 'm-24vcpu-192gb', 'g-32vcpu-128gb', 'so-16vcpu-128gb-intel', 'so-16vcpu-128gb', 'm6-16vcpu-128gb', 'gd-32vcpu-128gb', 'so1_5-16vcpu-128gb-intel', 'c2-48vcpu-96gb', 'm-24vcpu-192gb-intel', 'g-32vcpu-128gb-intel', 'm3-24vcpu-192gb', 'g-40vcpu-160gb', 'gd-32vcpu-128gb-intel', 'c5-32vcpu-64gb-intel', 'so1_5-16vcpu-128gb', 'c-48-intel', 'm3-24vcpu-192gb-intel', 'm-32vcpu-256gb', 'gd-40vcpu-160gb', 'g6_5-32vcpu-128gb', 'c2-48vcpu-96gb-intel', 'g5_5-32vcpu-128gb-intel', 'so-24vcpu-192gb-intel', 'so-24vcpu-192gb', 'm6-24vcpu-192gb', 'm-32vcpu-256gb-intel', 'c-60-intel', 'm3-32vcpu-256gb', 'so1_5-24vcpu-192gb-intel', 'm3-32vcpu-256gb-intel', 'g6_5-40vcpu-160gb', 'g-48vcpu-192gb-intel', 'gd-48vcpu-192gb-intel', 'c5-48vcpu-96gb-intel', 'so1_5-24vcpu-192gb', 'so-32vcpu-256gb-intel', 'so-32vcpu-256gb', 'm6-32vcpu-256gb', 'g5_5-48vcpu-192gb-intel', 'so1_5-32vcpu-256gb-intel', 'm-48vcpu-384gb-intel', 'c5-60vcpu-120gb-intel', 'so1_5-32vcpu-256gb', 'm3-48vcpu-384gb-intel', 'g5_5-60vcpu-240gb-intel']}, 'region_slug': 'nyc3'}
+INFO:     127.0.0.1:48948 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54800 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54802 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "API-Latency-Spike", "severity": "warning", "droplet_id": "123456782"}, "annotations": {"summary": "p99 Latency > 2000ms"}, "startsAt": "2026-03-18T19:17:53Z"}]}
+Pipeline start alert=API-Latency-Spike severity=warning
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "API latency has exceeded 2000ms",
+  "action": "noop",
+  "targetId": "123456782",
+  "severity": "warning"
+}
+Plan action=noop targetId=123456782
+INFO:     127.0.0.1:54804 - "POST /alert HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "DiskFillingUp", "severity": "critical", "droplet_id": "123456785"}, "annotations": {"summary": "Redis cache volume at 98% capacity"}, "startsAt": "2026-03-18T19:18:01Z"}]}
+Pipeline start alert=DiskFillingUp severity=critical
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Disk is filling up on Droplet 123456785",
+  "action": "noop",
+  "targetId": "123456785",
+  "severity": "critical"
+}
+Plan action=noop targetId=123456785
+INFO:     127.0.0.1:49544 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42980 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42980 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42992 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42176 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42184 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40314 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40320 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34776 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34780 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:34780 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34776 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34796 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34798 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34808 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:34816 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:57634 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57642 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35830 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35842 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46966 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46966 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59694 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59694 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51178 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51178 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46490 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46494 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39088 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39090 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:39090 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39088 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39094 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39098 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39110 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39122 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:49844 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "DiskFillingUp", "severity": "critical", "droplet_id": "123456785"}, "annotations": {"summary": "Redis cache volume at 98% capacity"}, "startsAt": "2026-03-18T19:23:34Z"}]}
+Pipeline start alert=DiskFillingUp severity=critical
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Disk is filling up on Droplet 123456785",
+  "action": "noop",
+  "targetId": "123456785",
+  "severity": "critical"
+}
+Plan action=noop targetId=123456785
+INFO:     127.0.0.1:50926 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "MemoryLeak-Database", "severity": "warning", "droplet_id": "123456780"}, "annotations": {"summary": "Memory consumption increasing on DB layer"}, "startsAt": "2026-03-18T19:23:45Z"}]}
+Pipeline start alert=MemoryLeak-Database severity=warning
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Memory consumption is increasing on the DB layer.",
+  "action": "noop",
+  "targetId": "123456780",
+  "severity": "warning"
+}
+Plan action=noop targetId=123456780
+INFO:     127.0.0.1:51592 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "Minor-CPU-Load", "severity": "warning", "droplet_id": "123456786"}, "annotations": {"summary": "Container CPU load mildly elevated"}, "startsAt": "2026-03-18T19:23:54Z"}]}
+Pipeline start alert=Minor-CPU-Load severity=warning
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Container CPU load mildly elevated",
+  "action": "noop",
+  "targetId": "123456786",
+  "severity": "warning"
+}
+Plan action=noop targetId=123456786
+INFO:     127.0.0.1:51606 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "API-Latency-Spike", "severity": "warning", "droplet_id": "123456782"}, "annotations": {"summary": "p99 Latency > 2000ms"}, "startsAt": "2026-03-18T19:24:00Z"}]}
+Pipeline start alert=API-Latency-Spike severity=warning
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "API latency has exceeded 2000ms",
+  "action": "noop",
+  "targetId": "123456782",
+  "severity": "warning"
+}
+Plan action=noop targetId=123456782
+INFO:     127.0.0.1:40564 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "HighCPU-Target", "severity": "critical", "droplet_id": "559247201"}, "annotations": {"summary": "CRITICAL: Core Web Server unresponsive. CPU 100%. Requires hard reboot."}, "startsAt": "2026-03-18T19:24:11Z"
+Pipeline start alert=HighCPU-Target severity=critical
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "High CPU usage on Core Web Server",
+  "action": "restart-droplet",
+  "targetId": "559247201",
+  "severity": "critical"
+}
+Plan action=restart-droplet targetId=559247201
+Droplet 559247201 → {'type': 'power_cycle'}
+Request URL: 'https://api.digitalocean.com/v2/droplets/559247201/actions'
+Request method: 'POST'
+Request headers:
+    'Content-Type': 'application/json'
+    'Content-Length': '23'
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '0b4ed289-2300-11f1-8f56-489ebd2ff37e'
+    'User-Agent': 'azsdk-python-pydo/0.28.0 Python/3.12.3 (Linux-6.17.0-14-generic-x86_64-with-glibc2.39)'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+Response status: 201
+Response headers:
+    'Date': 'Wed, 18 Mar 2026 19:24:13 GMT'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Content-Length': '3386'
+    'Connection': 'keep-alive'
+    'CF-RAY': 'REDACTED'
+    'Cache-Control': 'max-age=0, private, must-revalidate'
+    'ratelimit-limit': 'REDACTED'
+    'ratelimit-remaining': 'REDACTED'
+    'ratelimit-reset': 'REDACTED'
+    'x-envoy-upstream-service-time': 'REDACTED'
+    'x-gateway': 'REDACTED'
+    'x-request-id': 'REDACTED'
+    'x-response-from': 'REDACTED'
+    'x-runtime': 'REDACTED'
+    'do-upstream-service-time': 'REDACTED'
+    'cf-cache-status': 'REDACTED'
+    'Server': 'cloudflare'
+DO response: {'id': 3097172777, 'status': 'in-progress', 'type': 'power_cycle', 'started_at': '2026-03-18T19:24:13Z', 'completed_at': None, 'resource_id': 559247201, 'resource_type': 'droplet', 'region': {'name': 'New York 3', 'slug': 'nyc3', 'features': ['backups', 'ipv6', 'metadata', 'install_agent', 'storage', 'image_transfer'], 'available': True, 'sizes': ['s-1vcpu-512mb-10gb', 's-1vcpu-1gb', 's-1vcpu-1gb-amd', 's-1vcpu-1gb-intel', 's-1vcpu-1gb-35gb-intel', 's-1vcpu-2gb', 's-1vcpu-2gb-amd', 's-1vcpu-2gb-intel', 's-1vcpu-2gb-70gb-intel', 's-2vcpu-2gb', 's-2vcpu-2gb-amd', 's-2vcpu-2gb-intel', 's-2vcpu-2gb-90gb-intel', 's-2vcpu-4gb', 's-2vcpu-4gb-amd', 's-2vcpu-4gb-intel', 's-2vcpu-4gb-120gb-intel', 's-2vcpu-8gb-amd', 'c-2', 'c2-2vcpu-4gb', 's-2vcpu-8gb-160gb-intel', 's-4vcpu-8gb', 's-4vcpu-8gb-amd', 's-4vcpu-8gb-intel', 'c5-2vcpu-4gb', 'g-2vcpu-8gb', 's-4vcpu-8gb-240gb-intel', 'gd-2vcpu-8gb', 'g-2vcpu-8gb-intel', 'gd-2vcpu-8gb-intel', 's-4vcpu-16gb-amd', 'm-2vcpu-16gb', 'c-4', 'g6_5-2vcpu-8gb', 'g5_5-2vcpu-8gb-intel', 'c2-4vcpu-8gb', 's-4vcpu-16gb-320gb-intel', 'm-2vcpu-16gb-intel', 'm3-2vcpu-16gb', 'c-4-intel', 'm3-2vcpu-16gb-intel', 's-8vcpu-16gb-amd', 's-8vcpu-16gb-intel', 'c2-4vcpu-8gb-intel', 'c5-4vcpu-8gb', 'g-4vcpu-16gb', 's-8vcpu-16gb-480gb-intel', 'so-2vcpu-16gb-intel', 'so-2vcpu-16gb', 'm6-2vcpu-16gb', 'gd-4vcpu-16gb', 'so1_5-2vcpu-16gb-intel', 'g-4vcpu-16gb-intel', 'gd-4vcpu-16gb-intel', 'c5-4vcpu-8gb-intel', 'so1_5-2vcpu-16gb', 's-8vcpu-32gb-amd', 'm-4vcpu-32gb', 'c-8', 'g6_5-4vcpu-16gb', 'g5_5-4vcpu-16gb-intel', 'c2-8vcpu-16gb', 's-8vcpu-32gb-640gb-intel', 'm-4vcpu-32gb-intel', 'm3-4vcpu-32gb', 'c-8-intel', 'm3-4vcpu-32gb-intel', 'c2-8vcpu-16gb-intel', 'c5-8vcpu-16gb', 'g-8vcpu-32gb', 'so-4vcpu-32gb-intel', 'so-4vcpu-32gb', 'm6-4vcpu-32gb', 'gd-8vcpu-32gb', 'so1_5-4vcpu-32gb-intel', 'g-8vcpu-32gb-intel', 'gd-8vcpu-32gb-intel', 'c5-8vcpu-16gb-intel', 'so1_5-4vcpu-32gb', 'm-8vcpu-64gb', 'c-16', 'g6_5-8vcpu-32gb', 'g5_5-8vcpu-32gb-intel', 'c2-16vcpu-32gb', 'm-8vcpu-64gb-intel', 'm3-8vcpu-64gb', 'c-16-intel', 'm3-8vcpu-64gb-intel', 'c2-16vcpu-32gb-intel', 'c5-16vcpu-32gb', 'g-16vcpu-64gb', 'so-8vcpu-64gb-intel', 'so-8vcpu-64gb', 'm6-8vcpu-64gb', 'gd-16vcpu-64gb', 'so1_5-8vcpu-64gb-intel', 'g-16vcpu-64gb-intel', 'gd-16vcpu-64gb-intel', 'c5-16vcpu-32gb-intel', 'so1_5-8vcpu-64gb', 'm-16vcpu-128gb', 'c-32', 'g6_5-16vcpu-64gb', 'g5_5-16vcpu-64gb-intel', 'c2-32vcpu-64gb', 'm-16vcpu-128gb-intel', 'm3-16vcpu-128gb', 'c-32-intel', 'm3-16vcpu-128gb-intel', 'c2-32vcpu-64gb-intel', 'c5-32vcpu-64gb', 'c-48', 'm-24vcpu-192gb', 'g-32vcpu-128gb', 'so-16vcpu-128gb-intel', 'so-16vcpu-128gb', 'm6-16vcpu-128gb', 'gd-32vcpu-128gb', 'so1_5-16vcpu-128gb-intel', 'c2-48vcpu-96gb', 'm-24vcpu-192gb-intel', 'g-32vcpu-128gb-intel', 'm3-24vcpu-192gb', 'g-40vcpu-160gb', 'gd-32vcpu-128gb-intel', 'c5-32vcpu-64gb-intel', 'so1_5-16vcpu-128gb', 'c-48-intel', 'm3-24vcpu-192gb-intel', 'm-32vcpu-256gb', 'gd-40vcpu-160gb', 'g6_5-32vcpu-128gb', 'c2-48vcpu-96gb-intel', 'g5_5-32vcpu-128gb-intel', 'so-24vcpu-192gb-intel', 'so-24vcpu-192gb', 'm6-24vcpu-192gb', 'm-32vcpu-256gb-intel', 'c-60-intel', 'm3-32vcpu-256gb', 'so1_5-24vcpu-192gb-intel', 'm3-32vcpu-256gb-intel', 'g6_5-40vcpu-160gb', 'g-48vcpu-192gb-intel', 'gd-48vcpu-192gb-intel', 'c5-48vcpu-96gb-intel', 'so1_5-24vcpu-192gb', 'so-32vcpu-256gb-intel', 'so-32vcpu-256gb', 'm6-32vcpu-256gb', 'g5_5-48vcpu-192gb-intel', 'so1_5-32vcpu-256gb-intel', 'm-48vcpu-384gb-intel', 'c5-60vcpu-120gb-intel', 'so1_5-32vcpu-256gb', 'm3-48vcpu-384gb-intel', 'g5_5-60vcpu-240gb-intel']}, 'region_slug': 'nyc3'}
+Pipeline complete result={'id': 3097172777, 'status': 'in-progress', 'type': 'power_cycle', 'started_at': '2026-03-18T19:24:13Z', 'completed_at': None, 'resource_id': 559247201, 'resource_type': 'droplet', 'region': {'name': 'New York 3', 'slug': 'nyc3', 'features': ['backups', 'ipv6', 'metadata', 'install_agent', 'storage', 'image_transfer'], 'available': True, 'sizes': ['s-1vcpu-512mb-10gb', 's-1vcpu-1gb', 's-1vcpu-1gb-amd', 's-1vcpu-1gb-intel', 's-1vcpu-1gb-35gb-intel', 's-1vcpu-2gb', 's-1vcpu-2gb-amd', 's-1vcpu-2gb-intel', 's-1vcpu-2gb-70gb-intel', 's-2vcpu-2gb', 's-2vcpu-2gb-amd', 's-2vcpu-2gb-intel', 's-2vcpu-2gb-90gb-intel', 's-2vcpu-4gb', 's-2vcpu-4gb-amd', 's-2vcpu-4gb-intel', 's-2vcpu-4gb-120gb-intel', 's-2vcpu-8gb-amd', 'c-2', 'c2-2vcpu-4gb', 's-2vcpu-8gb-160gb-intel', 's-4vcpu-8gb', 's-4vcpu-8gb-amd', 's-4vcpu-8gb-intel', 'c5-2vcpu-4gb', 'g-2vcpu-8gb', 's-4vcpu-8gb-240gb-intel', 'gd-2vcpu-8gb', 'g-2vcpu-8gb-intel', 'gd-2vcpu-8gb-intel', 's-4vcpu-16gb-amd', 'm-2vcpu-16gb', 'c-4', 'g6_5-2vcpu-8gb', 'g5_5-2vcpu-8gb-intel', 'c2-4vcpu-8gb', 's-4vcpu-16gb-320gb-intel', 'm-2vcpu-16gb-intel', 'm3-2vcpu-16gb', 'c-4-intel', 'm3-2vcpu-16gb-intel', 's-8vcpu-16gb-amd', 's-8vcpu-16gb-intel', 'c2-4vcpu-8gb-intel', 'c5-4vcpu-8gb', 'g-4vcpu-16gb', 's-8vcpu-16gb-480gb-intel', 'so-2vcpu-16gb-intel', 'so-2vcpu-16gb', 'm6-2vcpu-16gb', 'gd-4vcpu-16gb', 'so1_5-2vcpu-16gb-intel', 'g-4vcpu-16gb-intel', 'gd-4vcpu-16gb-intel', 'c5-4vcpu-8gb-intel', 'so1_5-2vcpu-16gb', 's-8vcpu-32gb-amd', 'm-4vcpu-32gb', 'c-8', 'g6_5-4vcpu-16gb', 'g5_5-4vcpu-16gb-intel', 'c2-8vcpu-16gb', 's-8vcpu-32gb-640gb-intel', 'm-4vcpu-32gb-intel', 'm3-4vcpu-32gb', 'c-8-intel', 'm3-4vcpu-32gb-intel', 'c2-8vcpu-16gb-intel', 'c5-8vcpu-16gb', 'g-8vcpu-32gb', 'so-4vcpu-32gb-intel', 'so-4vcpu-32gb', 'm6-4vcpu-32gb', 'gd-8vcpu-32gb', 'so1_5-4vcpu-32gb-intel', 'g-8vcpu-32gb-intel', 'gd-8vcpu-32gb-intel', 'c5-8vcpu-16gb-intel', 'so1_5-4vcpu-32gb', 'm-8vcpu-64gb', 'c-16', 'g6_5-8vcpu-32gb', 'g5_5-8vcpu-32gb-intel', 'c2-16vcpu-32gb', 'm-8vcpu-64gb-intel', 'm3-8vcpu-64gb', 'c-16-intel', 'm3-8vcpu-64gb-intel', 'c2-16vcpu-32gb-intel', 'c5-16vcpu-32gb', 'g-16vcpu-64gb', 'so-8vcpu-64gb-intel', 'so-8vcpu-64gb', 'm6-8vcpu-64gb', 'gd-16vcpu-64gb', 'so1_5-8vcpu-64gb-intel', 'g-16vcpu-64gb-intel', 'gd-16vcpu-64gb-intel', 'c5-16vcpu-32gb-intel', 'so1_5-8vcpu-64gb', 'm-16vcpu-128gb', 'c-32', 'g6_5-16vcpu-64gb', 'g5_5-16vcpu-64gb-intel', 'c2-32vcpu-64gb', 'm-16vcpu-128gb-intel', 'm3-16vcpu-128gb', 'c-32-intel', 'm3-16vcpu-128gb-intel', 'c2-32vcpu-64gb-intel', 'c5-32vcpu-64gb', 'c-48', 'm-24vcpu-192gb', 'g-32vcpu-128gb', 'so-16vcpu-128gb-intel', 'so-16vcpu-128gb', 'm6-16vcpu-128gb', 'gd-32vcpu-128gb', 'so1_5-16vcpu-128gb-intel', 'c2-48vcpu-96gb', 'm-24vcpu-192gb-intel', 'g-32vcpu-128gb-intel', 'm3-24vcpu-192gb', 'g-40vcpu-160gb', 'gd-32vcpu-128gb-intel', 'c5-32vcpu-64gb-intel', 'so1_5-16vcpu-128gb', 'c-48-intel', 'm3-24vcpu-192gb-intel', 'm-32vcpu-256gb', 'gd-40vcpu-160gb', 'g6_5-32vcpu-128gb', 'c2-48vcpu-96gb-intel', 'g5_5-32vcpu-128gb-intel', 'so-24vcpu-192gb-intel', 'so-24vcpu-192gb', 'm6-24vcpu-192gb', 'm-32vcpu-256gb-intel', 'c-60-intel', 'm3-32vcpu-256gb', 'so1_5-24vcpu-192gb-intel', 'm3-32vcpu-256gb-intel', 'g6_5-40vcpu-160gb', 'g-48vcpu-192gb-intel', 'gd-48vcpu-192gb-intel', 'c5-48vcpu-96gb-intel', 'so1_5-24vcpu-192gb', 'so-32vcpu-256gb-intel', 'so-32vcpu-256gb', 'm6-32vcpu-256gb', 'g5_5-48vcpu-192gb-intel', 'so1_5-32vcpu-256gb-intel', 'm-48vcpu-384gb-intel', 'c5-60vcpu-120gb-intel', 'so1_5-32vcpu-256gb', 'm3-48vcpu-384gb-intel', 'g5_5-60vcpu-240gb-intel']}, 'region_slug': 'nyc3'}
+INFO:     127.0.0.1:43514 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43518 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43518 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43518 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43518 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43518 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43518 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43518 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43518 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43518 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50530 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50538 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:50538 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39448 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39460 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39472 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:39486 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "HighCPU-Target", "severity": "critical", "droplet_id": "559247201"}, "annotations": {"summary": "CRITICAL: Core Web Server unresponsive. CPU 100%. Requires hard reboot."}, "startsAt": "2026-03-18T19:27:47Z"
+Pipeline start alert=HighCPU-Target severity=critical
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "High CPU usage on Core Web Server",
+  "action": "restart-droplet",
+  "targetId": "559247201",
+  "severity": "critical"
+}
+Plan action=restart-droplet targetId=559247201
+Droplet 559247201 → {'type': 'power_cycle'}
+Request URL: 'https://api.digitalocean.com/v2/droplets/559247201/actions'
+Request method: 'POST'
+Request headers:
+    'Content-Type': 'application/json'
+    'Content-Length': '23'
+    'Accept': 'application/json'
+    'x-ms-client-request-id': '8c3fb82b-2300-11f1-9285-489ebd2ff37e'
+    'User-Agent': 'azsdk-python-pydo/0.28.0 Python/3.12.3 (Linux-6.17.0-14-generic-x86_64-with-glibc2.39)'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+Response status: 201
+Response headers:
+    'Date': 'Wed, 18 Mar 2026 19:27:49 GMT'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Content-Length': '3386'
+    'Connection': 'keep-alive'
+    'CF-RAY': 'REDACTED'
+    'Cache-Control': 'max-age=0, private, must-revalidate'
+    'ratelimit-limit': 'REDACTED'
+    'ratelimit-remaining': 'REDACTED'
+    'ratelimit-reset': 'REDACTED'
+    'x-envoy-upstream-service-time': 'REDACTED'
+    'x-gateway': 'REDACTED'
+    'x-request-id': 'REDACTED'
+    'x-response-from': 'REDACTED'
+    'x-runtime': 'REDACTED'
+    'do-upstream-service-time': 'REDACTED'
+    'cf-cache-status': 'REDACTED'
+    'Server': 'cloudflare'
+DO response: {'id': 3097176515, 'status': 'in-progress', 'type': 'power_cycle', 'started_at': '2026-03-18T19:27:48Z', 'completed_at': None, 'resource_id': 559247201, 'resource_type': 'droplet', 'region': {'name': 'New York 3', 'slug': 'nyc3', 'features': ['backups', 'ipv6', 'metadata', 'install_agent', 'storage', 'image_transfer'], 'available': True, 'sizes': ['s-1vcpu-512mb-10gb', 's-1vcpu-1gb', 's-1vcpu-1gb-amd', 's-1vcpu-1gb-intel', 's-1vcpu-1gb-35gb-intel', 's-1vcpu-2gb', 's-1vcpu-2gb-amd', 's-1vcpu-2gb-intel', 's-1vcpu-2gb-70gb-intel', 's-2vcpu-2gb', 's-2vcpu-2gb-amd', 's-2vcpu-2gb-intel', 's-2vcpu-2gb-90gb-intel', 's-2vcpu-4gb', 's-2vcpu-4gb-amd', 's-2vcpu-4gb-intel', 's-2vcpu-4gb-120gb-intel', 's-2vcpu-8gb-amd', 'c-2', 'c2-2vcpu-4gb', 's-2vcpu-8gb-160gb-intel', 's-4vcpu-8gb', 's-4vcpu-8gb-amd', 's-4vcpu-8gb-intel', 'c5-2vcpu-4gb', 'g-2vcpu-8gb', 's-4vcpu-8gb-240gb-intel', 'gd-2vcpu-8gb', 'g-2vcpu-8gb-intel', 'gd-2vcpu-8gb-intel', 's-4vcpu-16gb-amd', 'm-2vcpu-16gb', 'c-4', 'g6_5-2vcpu-8gb', 'g5_5-2vcpu-8gb-intel', 'c2-4vcpu-8gb', 's-4vcpu-16gb-320gb-intel', 'm-2vcpu-16gb-intel', 'm3-2vcpu-16gb', 'c-4-intel', 'm3-2vcpu-16gb-intel', 's-8vcpu-16gb-amd', 's-8vcpu-16gb-intel', 'c2-4vcpu-8gb-intel', 'c5-4vcpu-8gb', 'g-4vcpu-16gb', 's-8vcpu-16gb-480gb-intel', 'so-2vcpu-16gb-intel', 'so-2vcpu-16gb', 'm6-2vcpu-16gb', 'gd-4vcpu-16gb', 'so1_5-2vcpu-16gb-intel', 'g-4vcpu-16gb-intel', 'gd-4vcpu-16gb-intel', 'c5-4vcpu-8gb-intel', 'so1_5-2vcpu-16gb', 's-8vcpu-32gb-amd', 'm-4vcpu-32gb', 'c-8', 'g6_5-4vcpu-16gb', 'g5_5-4vcpu-16gb-intel', 'c2-8vcpu-16gb', 's-8vcpu-32gb-640gb-intel', 'm-4vcpu-32gb-intel', 'm3-4vcpu-32gb', 'c-8-intel', 'm3-4vcpu-32gb-intel', 'c2-8vcpu-16gb-intel', 'c5-8vcpu-16gb', 'g-8vcpu-32gb', 'so-4vcpu-32gb-intel', 'so-4vcpu-32gb', 'm6-4vcpu-32gb', 'gd-8vcpu-32gb', 'so1_5-4vcpu-32gb-intel', 'g-8vcpu-32gb-intel', 'gd-8vcpu-32gb-intel', 'c5-8vcpu-16gb-intel', 'so1_5-4vcpu-32gb', 'm-8vcpu-64gb', 'c-16', 'g6_5-8vcpu-32gb', 'g5_5-8vcpu-32gb-intel', 'c2-16vcpu-32gb', 'm-8vcpu-64gb-intel', 'm3-8vcpu-64gb', 'c-16-intel', 'm3-8vcpu-64gb-intel', 'c2-16vcpu-32gb-intel', 'c5-16vcpu-32gb', 'g-16vcpu-64gb', 'so-8vcpu-64gb-intel', 'so-8vcpu-64gb', 'm6-8vcpu-64gb', 'gd-16vcpu-64gb', 'so1_5-8vcpu-64gb-intel', 'g-16vcpu-64gb-intel', 'gd-16vcpu-64gb-intel', 'c5-16vcpu-32gb-intel', 'so1_5-8vcpu-64gb', 'm-16vcpu-128gb', 'c-32', 'g6_5-16vcpu-64gb', 'g5_5-16vcpu-64gb-intel', 'c2-32vcpu-64gb', 'm-16vcpu-128gb-intel', 'm3-16vcpu-128gb', 'c-32-intel', 'm3-16vcpu-128gb-intel', 'c2-32vcpu-64gb-intel', 'c5-32vcpu-64gb', 'c-48', 'm-24vcpu-192gb', 'g-32vcpu-128gb', 'so-16vcpu-128gb-intel', 'so-16vcpu-128gb', 'm6-16vcpu-128gb', 'gd-32vcpu-128gb', 'so1_5-16vcpu-128gb-intel', 'c2-48vcpu-96gb', 'm-24vcpu-192gb-intel', 'g-32vcpu-128gb-intel', 'm3-24vcpu-192gb', 'g-40vcpu-160gb', 'gd-32vcpu-128gb-intel', 'c5-32vcpu-64gb-intel', 'so1_5-16vcpu-128gb', 'c-48-intel', 'm3-24vcpu-192gb-intel', 'm-32vcpu-256gb', 'gd-40vcpu-160gb', 'g6_5-32vcpu-128gb', 'c2-48vcpu-96gb-intel', 'g5_5-32vcpu-128gb-intel', 'so-24vcpu-192gb-intel', 'so-24vcpu-192gb', 'm6-24vcpu-192gb', 'm-32vcpu-256gb-intel', 'c-60-intel', 'm3-32vcpu-256gb', 'so1_5-24vcpu-192gb-intel', 'm3-32vcpu-256gb-intel', 'g6_5-40vcpu-160gb', 'g-48vcpu-192gb-intel', 'gd-48vcpu-192gb-intel', 'c5-48vcpu-96gb-intel', 'so1_5-24vcpu-192gb', 'so-32vcpu-256gb-intel', 'so-32vcpu-256gb', 'm6-32vcpu-256gb', 'g5_5-48vcpu-192gb-intel', 'so1_5-32vcpu-256gb-intel', 'm-48vcpu-384gb-intel', 'c5-60vcpu-120gb-intel', 'so1_5-32vcpu-256gb', 'm3-48vcpu-384gb-intel', 'g5_5-60vcpu-240gb-intel']}, 'region_slug': 'nyc3'}
+Pipeline complete result={'id': 3097176515, 'status': 'in-progress', 'type': 'power_cycle', 'started_at': '2026-03-18T19:27:48Z', 'completed_at': None, 'resource_id': 559247201, 'resource_type': 'droplet', 'region': {'name': 'New York 3', 'slug': 'nyc3', 'features': ['backups', 'ipv6', 'metadata', 'install_agent', 'storage', 'image_transfer'], 'available': True, 'sizes': ['s-1vcpu-512mb-10gb', 's-1vcpu-1gb', 's-1vcpu-1gb-amd', 's-1vcpu-1gb-intel', 's-1vcpu-1gb-35gb-intel', 's-1vcpu-2gb', 's-1vcpu-2gb-amd', 's-1vcpu-2gb-intel', 's-1vcpu-2gb-70gb-intel', 's-2vcpu-2gb', 's-2vcpu-2gb-amd', 's-2vcpu-2gb-intel', 's-2vcpu-2gb-90gb-intel', 's-2vcpu-4gb', 's-2vcpu-4gb-amd', 's-2vcpu-4gb-intel', 's-2vcpu-4gb-120gb-intel', 's-2vcpu-8gb-amd', 'c-2', 'c2-2vcpu-4gb', 's-2vcpu-8gb-160gb-intel', 's-4vcpu-8gb', 's-4vcpu-8gb-amd', 's-4vcpu-8gb-intel', 'c5-2vcpu-4gb', 'g-2vcpu-8gb', 's-4vcpu-8gb-240gb-intel', 'gd-2vcpu-8gb', 'g-2vcpu-8gb-intel', 'gd-2vcpu-8gb-intel', 's-4vcpu-16gb-amd', 'm-2vcpu-16gb', 'c-4', 'g6_5-2vcpu-8gb', 'g5_5-2vcpu-8gb-intel', 'c2-4vcpu-8gb', 's-4vcpu-16gb-320gb-intel', 'm-2vcpu-16gb-intel', 'm3-2vcpu-16gb', 'c-4-intel', 'm3-2vcpu-16gb-intel', 's-8vcpu-16gb-amd', 's-8vcpu-16gb-intel', 'c2-4vcpu-8gb-intel', 'c5-4vcpu-8gb', 'g-4vcpu-16gb', 's-8vcpu-16gb-480gb-intel', 'so-2vcpu-16gb-intel', 'so-2vcpu-16gb', 'm6-2vcpu-16gb', 'gd-4vcpu-16gb', 'so1_5-2vcpu-16gb-intel', 'g-4vcpu-16gb-intel', 'gd-4vcpu-16gb-intel', 'c5-4vcpu-8gb-intel', 'so1_5-2vcpu-16gb', 's-8vcpu-32gb-amd', 'm-4vcpu-32gb', 'c-8', 'g6_5-4vcpu-16gb', 'g5_5-4vcpu-16gb-intel', 'c2-8vcpu-16gb', 's-8vcpu-32gb-640gb-intel', 'm-4vcpu-32gb-intel', 'm3-4vcpu-32gb', 'c-8-intel', 'm3-4vcpu-32gb-intel', 'c2-8vcpu-16gb-intel', 'c5-8vcpu-16gb', 'g-8vcpu-32gb', 'so-4vcpu-32gb-intel', 'so-4vcpu-32gb', 'm6-4vcpu-32gb', 'gd-8vcpu-32gb', 'so1_5-4vcpu-32gb-intel', 'g-8vcpu-32gb-intel', 'gd-8vcpu-32gb-intel', 'c5-8vcpu-16gb-intel', 'so1_5-4vcpu-32gb', 'm-8vcpu-64gb', 'c-16', 'g6_5-8vcpu-32gb', 'g5_5-8vcpu-32gb-intel', 'c2-16vcpu-32gb', 'm-8vcpu-64gb-intel', 'm3-8vcpu-64gb', 'c-16-intel', 'm3-8vcpu-64gb-intel', 'c2-16vcpu-32gb-intel', 'c5-16vcpu-32gb', 'g-16vcpu-64gb', 'so-8vcpu-64gb-intel', 'so-8vcpu-64gb', 'm6-8vcpu-64gb', 'gd-16vcpu-64gb', 'so1_5-8vcpu-64gb-intel', 'g-16vcpu-64gb-intel', 'gd-16vcpu-64gb-intel', 'c5-16vcpu-32gb-intel', 'so1_5-8vcpu-64gb', 'm-16vcpu-128gb', 'c-32', 'g6_5-16vcpu-64gb', 'g5_5-16vcpu-64gb-intel', 'c2-32vcpu-64gb', 'm-16vcpu-128gb-intel', 'm3-16vcpu-128gb', 'c-32-intel', 'm3-16vcpu-128gb-intel', 'c2-32vcpu-64gb-intel', 'c5-32vcpu-64gb', 'c-48', 'm-24vcpu-192gb', 'g-32vcpu-128gb', 'so-16vcpu-128gb-intel', 'so-16vcpu-128gb', 'm6-16vcpu-128gb', 'gd-32vcpu-128gb', 'so1_5-16vcpu-128gb-intel', 'c2-48vcpu-96gb', 'm-24vcpu-192gb-intel', 'g-32vcpu-128gb-intel', 'm3-24vcpu-192gb', 'g-40vcpu-160gb', 'gd-32vcpu-128gb-intel', 'c5-32vcpu-64gb-intel', 'so1_5-16vcpu-128gb', 'c-48-intel', 'm3-24vcpu-192gb-intel', 'm-32vcpu-256gb', 'gd-40vcpu-160gb', 'g6_5-32vcpu-128gb', 'c2-48vcpu-96gb-intel', 'g5_5-32vcpu-128gb-intel', 'so-24vcpu-192gb-intel', 'so-24vcpu-192gb', 'm6-24vcpu-192gb', 'm-32vcpu-256gb-intel', 'c-60-intel', 'm3-32vcpu-256gb', 'so1_5-24vcpu-192gb-intel', 'm3-32vcpu-256gb-intel', 'g6_5-40vcpu-160gb', 'g-48vcpu-192gb-intel', 'gd-48vcpu-192gb-intel', 'c5-48vcpu-96gb-intel', 'so1_5-24vcpu-192gb', 'so-32vcpu-256gb-intel', 'so-32vcpu-256gb', 'm6-32vcpu-256gb', 'g5_5-48vcpu-192gb-intel', 'so1_5-32vcpu-256gb-intel', 'm-48vcpu-384gb-intel', 'c5-60vcpu-120gb-intel', 'so1_5-32vcpu-256gb', 'm3-48vcpu-384gb-intel', 'g5_5-60vcpu-240gb-intel']}, 'region_slug': 'nyc3'}
+INFO:     127.0.0.1:41086 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41102 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:41102 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39466 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41104 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41118 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41136 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:41118 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "MemoryLeak-Database", "severity": "warning", "droplet_id": "123456780"}, "annotations": {"summary": "Memory consumption increasing on DB layer"}, "startsAt": "2026-03-18T19:27:55Z"}]}
+Pipeline start alert=MemoryLeak-Database severity=warning
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Memory consumption is increasing on the DB layer.",
+  "action": "noop",
+  "targetId": "123456780",
+  "severity": "warning"
+}
+Plan action=noop targetId=123456780
+INFO:     127.0.0.1:60928 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41118 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41104 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41104 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41104 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41104 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41104 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41104 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "Minor-CPU-Load", "severity": "warning", "droplet_id": "123456786"}, "annotations": {"summary": "Container CPU load mildly elevated"}, "startsAt": "2026-03-18T19:28:07Z"}]}
+Pipeline start alert=Minor-CPU-Load severity=warning
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Container CPU load mildly elevated",
+  "action": "noop",
+  "targetId": "123456786",
+  "severity": "warning"
+}
+Plan action=noop targetId=123456786
+INFO:     127.0.0.1:40998 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41104 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "DiskFillingUp", "severity": "critical", "droplet_id": "123456785"}, "annotations": {"summary": "Redis cache volume at 98% capacity"}, "startsAt": "2026-03-18T19:28:17Z"}]}
+Pipeline start alert=DiskFillingUp severity=critical
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "Disk is filling up on Droplet 123456785",
+  "action": "noop",
+  "targetId": "123456785",
+  "severity": "critical"
+}
+Plan action=noop targetId=123456785
+INFO:     127.0.0.1:34920 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+Alert received: {"version": "4", "status": "firing", "alerts": [{"status": "firing", "labels": {"alertname": "API-Latency-Spike", "severity": "warning", "droplet_id": "123456782"}, "annotations": {"summary": "p99 Latency > 2000ms"}, "startsAt": "2026-03-18T19:28:25Z"}]}
+Pipeline start alert=API-Latency-Spike severity=warning
+Sending alert to LLM model=llama3-8b-instruct
+LLM raw response: {
+  "diagnosis": "API latency has spiked to over 2000ms.",
+  "action": "noop",
+  "targetId": "123456782",
+  "severity": "warning"
+}
+Plan action=noop targetId=123456782
+INFO:     127.0.0.1:56680 - "POST /alert HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41002 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57736 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46488 - "GET /metrics/summary HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'demo_chaos_test.py'. Reloading...
+INFO:     Shutting down
+INFO:     connection closed
+INFO:     Waiting for application shutdown.
+DOzen shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13582]
+gradient_adk tracing enabled
+INFO:     Started server process [15881]
+INFO:     Waiting for application startup.
+DOzen starting up
+OpenLIT telemetry disabled via config
+Prometheus metrics server on :8000
+INFO:     Application startup complete.

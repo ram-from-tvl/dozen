@@ -1,0 +1,42 @@
+name: Build → Push → Deploy
+
+on:
+  push:
+    branches: [main]
+
+env:
+  REGISTRY: registry.digitalocean.com
+  IMAGE: ${{ secrets.DO_REGISTRY_NAME }}/dozen
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install doctl
+        uses: digitalocean/action-doctl@v2
+        with:
+          token: ${{ secrets.DO_API_TOKEN }}
+
+      - name: Log in to DO Container Registry
+        run: doctl registries login --expiry-seconds 1200
+
+      - name: Build image
+        run: |
+          docker build \
+            -t ${{ env.REGISTRY }}/${{ env.IMAGE }}:${{ github.sha }} \
+            -t ${{ env.REGISTRY }}/${{ env.IMAGE }}:latest \
+            .
+
+      - name: Push image
+        run: |
+          docker push ${{ env.REGISTRY }}/${{ env.IMAGE }}:${{ github.sha }}
+          docker push ${{ env.REGISTRY }}/${{ env.IMAGE }}:latest
+
+      - name: Restart dozen on Droplet
+        run: |
+          doctl compute ssh ${{ secrets.DROPLET_NAME }} \
+            --ssh-command "cd /opt/dozen && \
+              docker compose pull dozen && \
+              docker compose up -d --no-deps dozen"

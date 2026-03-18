@@ -1,0 +1,27 @@
+# Web framework
+fastapi>=0.111
+uvicorn[standard]>=0.29
+
+# Settings
+pydantic-settings>=2.2
+
+# DO Gradient inference (OpenAI-compatible client pointed at inference.do-ai.run)
+openai>=1.30
+
+# DigitalOcean REST API client
+pydo>=0.10
+
+# Prometheus metrics
+prometheus-client>=0.20
+
+# Slack / HTTP
+requests>=2.31
+
+# Gradient ADK (optional — enables hosted deployment + trace decorators)
+gradient-adk>=0.1
+
+# OpenLIT observability (optional — gracefully skipped if unreachable)
+openlit>=1.0
+
+# Env loading
+python-dotenv>=1.0
